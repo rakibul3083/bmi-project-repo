@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: aliceblue;
+}
+
+.bmi-main{
+    width: 600px;
+    background-color: aquamarine;
+    margin: 0 auto;
+    padding: 200px 100px;
+}
+.bmi-main h3{
+    font-size: 2.5rem;
+    color: black;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.bmi-main p{
+    font-size: 1.25rem;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: black;
+}
+.bmi-main input{
+    border: none;
+    outline: none;
+    width: 400px;
+    height: 40px;
+    background-color: beige;
+    padding: 10px;
+    border-radius: 10px;
+}
+.bmi-main input[type]{
+    font-size: 1.5rem;
+}
+.bmi-main button{
+    color: black;
+    background-color: #97c9c9;
+     font-size: 1.25rem;
+    font-family: sans-serif;
+    font-weight: 500;
+    padding: 15px 50px;
+      border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 10px;
+
+}
+#result{
+    font-size: 1.25rem;
+    color: #3f51b5;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 575px){
+    .bmi-main{
+        width: 100%;
+    }
+}
+    
+
